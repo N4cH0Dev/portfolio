@@ -1,0 +1,192 @@
+/*
+ * Design tokens. Every colour, face, size, space and curve goes through here.
+ * Light is the default; dark is re-derived (never inverted) under [data-theme="dark"].
+ * Hue never moves between modes: ink-navy 256, availability emerald 162.
+ */
+
+@theme static {
+  /* Drop Tailwind's default palette: only the tokens below exist as colours. */
+  --color-*: initial;
+
+  /* Paper, ink and rules (light) */
+  --color-paper: oklch(97.5% 0.006 256);
+  --color-paper-2: oklch(94.8% 0.009 256);
+  --color-paper-3: oklch(91.8% 0.012 256);
+  --color-ink: oklch(20% 0.014 256);
+  --color-ink-2: oklch(40% 0.014 256);
+  --color-muted: oklch(50.5% 0.012 256);
+  --color-rule: oklch(86.5% 0.012 256);
+  /* Input and control edges: 3:1 against paper and paper-2 */
+  --color-edge: oklch(62% 0.014 256);
+
+  /* Accent: deep navy-indigo, a signal not a fill */
+  --color-accent: oklch(37.5% 0.145 256);
+  --color-accent-hover: oklch(32% 0.145 256);
+  --color-accent-ink: oklch(97.5% 0.006 256);
+  --color-focus: oklch(42% 0.185 256);
+
+  /* Availability and "copied": emerald, used sparingly */
+  --color-status: oklch(46% 0.125 162);
+  --color-status-bg: oklch(94.2% 0.028 162);
+
+  /* Form feedback */
+  --color-error: oklch(52% 0.19 27);
+  --color-success: oklch(50% 0.12 150);
+
+  /* Type scale (1.25 ratio from a 16px body) */
+  --text-xs: 0.8125rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5625rem;
+  --text-2xl: 1.953rem;
+  --text-3xl: 2.441rem;
+  --text-display: clamp(2.5rem, 4.4vw + 0.75rem, 4.25rem);
+  --text-display--line-height: 1.04;
+  --text-display--letter-spacing: -0.03em;
+  --text-display-s: clamp(2.25rem, 3.4vw + 0.5rem, 3.5rem);
+  --text-display-s--line-height: 1.08;
+  --text-display-s--letter-spacing: -0.025em;
+  --text-section: clamp(1.875rem, 2.2vw + 1rem, 3rem);
+  --text-section--line-height: 1.1;
+  --text-section--letter-spacing: -0.02em;
+  --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem);
+  --text-title--line-height: 1.25;
+  --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.3125rem);
+  --text-lead--line-height: 1.55;
+
+  /* Shape */
+  --radius-card: 6px;
+  --radius-control: 6px;
+  --radius-pill: 999px;
+  --shadow-card: none;
+
+  /* Motion curves (Emil Kowalski): ease-out for arrivals, ease-in-out for on-screen moves. No ease-in on UI. */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  --default-transition-duration: 160ms;
+  --default-transition-timing-function: var(--ease-out);
+
+  /* Spacing tokens exposed to Tailwind (p-md, gap-lg, py-3xl, ...) */
+  --spacing-3xs: var(--space-3xs);
+  --spacing-2xs: var(--space-2xs);
+  --spacing-xs: var(--space-xs);
+  --spacing-sm: var(--space-sm);
+  --spacing-md: var(--space-md);
+  --spacing-lg: var(--space-lg);
+  --spacing-xl: var(--space-xl);
+  --spacing-2xl: var(--space-2xl);
+  --spacing-3xl: var(--space-3xl);
+  --spacing-4xl: var(--space-4xl);
+}
+
+/* Faces come from next/font (see src/app/[locale]/layout.tsx), resolved on <html>. */
+@theme inline {
+  --font-display: var(--font-rethink-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-ibm-plex-sans), ui-sans-serif, system-ui, sans-serif;
+  /* Outlier, one role only: dates, certification IDs, stack metadata */
+  --font-outlier: var(--font-ibm-plex-mono), ui-monospace, monospace;
+  --font-mono: var(--font-ibm-plex-mono), ui-monospace, monospace;
+}
+
+:root {
+  color-scheme: light;
+
+  --space-3xs: 2px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-2xl: 64px;
+  --space-3xl: 96px;
+  --space-4xl: 144px;
+
+  --dur-micro: 120ms;
+  --dur-short: 200ms;
+  --dur-long: 420ms;
+
+  /* Container: 1280px outer, 1152px of content at desktop gutters */
+  --container: 80rem;
+  --gutter: 64px;
+  --gap-columns: 32px;
+  --section-gap-s: 96px;
+  --section-gap: 128px;
+  --section-gap-l: 160px;
+  --header-h: 64px;
+
+  --z-base: 1;
+  --z-raised: 10;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-sticky-nav: 300;
+  --z-modal: 400;
+  --z-toast: 500;
+  --z-tooltip: 600;
+  --rule-hair: 1px;
+
+  --body-weight: 400;
+
+  /* Architectural Hero backdrop washes (derived from anchor hue 256) */
+  --color-backdrop-dot: oklch(20% 0.014 256 / 0.13);
+  --color-backdrop-mask: oklch(20% 0.01 256 / 0.85);
+  --color-backdrop-halo: oklch(37.5% 0.145 256 / 0.09);
+  --color-backdrop-halo-mid: oklch(37.5% 0.145 256 / 0.03);
+  --color-backdrop-pointer: oklch(37.5% 0.145 256 / 0.08);
+}
+
+@media (max-width: 60rem) {
+  :root {
+    --gutter: 24px;
+    --section-gap-s: 72px;
+    --section-gap: 96px;
+    --section-gap-l: 120px;
+  }
+}
+
+@media (max-width: 40rem) {
+  :root {
+    --gutter: 16px;
+    --section-gap-s: 56px;
+    --section-gap: 72px;
+    --section-gap-l: 96px;
+    --gap-columns: 16px;
+  }
+}
+
+/* Dark: lighter surfaces are higher, no shadows, accent softened and lifted. */
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --color-paper: oklch(15.5% 0.012 256);
+  --color-paper-2: oklch(18.8% 0.013 256);
+  --color-paper-3: oklch(22.2% 0.014 256);
+  --color-ink: oklch(93.5% 0.008 256);
+  --color-ink-2: oklch(75.5% 0.012 256);
+  --color-muted: oklch(63.5% 0.012 256);
+  --color-rule: oklch(29.5% 0.014 256);
+  --color-edge: oklch(52% 0.014 256);
+
+  --color-accent: oklch(66.5% 0.125 256);
+  --color-accent-hover: oklch(72% 0.125 256);
+  --color-accent-ink: oklch(15.5% 0.012 256);
+  --color-focus: oklch(70.5% 0.165 256);
+
+  --color-status: oklch(72.5% 0.115 162);
+  --color-status-bg: oklch(23% 0.032 162);
+
+  --color-error: oklch(70% 0.16 27);
+  --color-success: oklch(72% 0.12 150);
+
+  /* Light-on-dark reads optically heavier */
+  --body-weight: 350;
+
+  /* Dark-mode architectural backdrop washes (anchor hue 256) */
+  --color-backdrop-dot: oklch(93.5% 0.008 256 / 0.11);
+  --color-backdrop-mask: oklch(20% 0.01 256 / 0.85);
+  --color-backdrop-halo: oklch(66.5% 0.125 256 / 0.14);
+  --color-backdrop-halo-mid: oklch(66.5% 0.125 256 / 0.045);
+  --color-backdrop-pointer: oklch(66.5% 0.125 256 / 0.12);
+}

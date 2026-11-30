@@ -1,36 +1,26 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# José Ignacio Díaz Romero — Portfolio
 
-## Getting Started
+Bilingual (ES/EN) software engineering portfolio focused on enterprise systems (**GeneXus 18**) and **Full-Stack** custom development. Designed for two distinct audiences: technical recruiters/HR and B2B clients looking for custom software solutions.
 
-First, run the development server:
+## Stack
+
+- **Framework:** Next.js 16 (App Router, `src/proxy.ts`, static prerendering)
+- **Language:** TypeScript (strict mode + compile-time ES/EN message parity check)
+- **Styling & Motion:** Tailwind CSS v4, OKLCH Light/Dark design tokens (`next-themes`), `motion`
+- **i18n:** `next-intl` with automatic `Accept-Language` detection (`/es` for Spanish, `/en` default fallback)
+- **SEO & Metadata:** Dynamic localized Open Graph images (`next/og`), custom SVG favicon, `robots.ts`, `sitemap.ts`
+
+## Key Features
+
+- **Dual-Audience Contact Architecture (`#contact`):**
+  - **Clients (`ProjectIntake`):** Decoupled 4-step intake wizard generating structured project summaries exported to WhatsApp, Email, or Clipboard (architected with a typed adapter ready for future n8n/conversational bot integration).
+  - **Recruiters (`RecruiterPanel`):** Zero-friction panel with localized resume downloads, one-click email copy, and deep-link support (`?tab=recruiters#contact`).
+- **Interactive Engineering Blueprint:** Animated architecture switcher comparing Enterprise (GeneXus 18) and Full-Stack workflows.
+- **AppSec Hardening:** Restrictive CSP, `Permissions-Policy`, `X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff`, anti-CRLF/URL sanitization, and strict hash validation.
+- **Accessibility:** Keyboard-navigable tabs and controls, instant `:focus-visible`, and full `prefers-reduced-motion` support.
+
+## Local Development
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.

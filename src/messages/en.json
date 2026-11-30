@@ -1,0 +1,428 @@
+{
+  "Metadata": {
+    "siteName": "José Ignacio Díaz Romero",
+    "title": "José Ignacio Díaz Romero | Software Analyst & Full-Stack Developer",
+    "description": "Software analyst and developer experienced in GeneXus 18 enterprise systems and Full-Stack web engineering (React, TypeScript, Node.js, Java, Python). Studying Systems Engineering at UTN."
+  },
+  "Nav": {
+    "skipToContent": "Skip to content",
+    "ariaLabel": "Main navigation",
+    "services": "Services",
+    "experience": "Experience",
+    "projects": "Projects",
+    "stack": "Stack",
+    "contact": "Contact"
+  },
+  "Header": {
+    "homeAriaLabel": "José Ignacio Díaz Romero, go to top",
+    "localeSwitcherLabel": "Language",
+    "localeNames": {
+      "es": "Español",
+      "en": "English"
+    },
+    "themeToggleLabel": "Dark mode",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu"
+  },
+  "Hero": {
+    "availability": "Available for custom systems and software engineering roles",
+    "identityName": "José Ignacio Díaz Romero",
+    "identityRole": "Software Analyst & Developer",
+    "headline": "Software engineering built on systems analysis and solid fundamentals.",
+    "lede": "Over 2 years designing, modernizing, and shipping enterprise systems in GeneXus\u00A018 and Full-Stack applications (React, TypeScript, Node.js, Java, and Python), grounded in data modeling, APIs, and university training at UTN.",
+    "primaryCta": "Request a custom system",
+    "secondaryCta": "Download Resume",
+    "experienceLink": "View experience",
+    "specLabel": "Verifiable credentials",
+    "specs": {
+      "educationLabel": "University education",
+      "educationValue": "UTN Tucumán",
+      "educationDetail": "Programming Degree (2026) & Systems Eng.",
+      "certificationsLabel": "GeneXus certifications",
+      "certificationsValue": "Advanced & Core",
+      "certificationsDetail": "2025-38697, 2025-38484",
+      "focusLabel": "Dual focus",
+      "focusValue": "GeneXus\u00A018 & Full-Stack",
+      "focusDetail": "Systems analysis, architecture, integrations"
+    },
+    "blueprint": {
+      "ariaLabel": "Architecture workflow by focus",
+      "tabsLabel": "Select architectural focus",
+      "modes": {
+        "enterprise": {
+          "label": "Enterprise (GeneXus\u00A018)",
+          "summary": "Corporate platforms, legacy reengineering, and core operations",
+          "layers": [
+            {
+              "index": "01",
+              "title": "Analysis & Data Modeling",
+              "detail": "Functional discovery, legacy desktop code analysis, and relational schema design.",
+              "tech": ["MySQL", "SQL Server", "PostgreSQL"]
+            },
+            {
+              "index": "02",
+              "title": "Core & Business Logic",
+              "detail": "GeneXus\u00A018 (Java Generator), WorkWithPlus\u00A015 patterns, and GAM role-based security.",
+              "tech": ["GeneXus 18", "WorkWithPlus 15", "GAM"]
+            },
+            {
+              "index": "03",
+              "title": "Integration & Deployment",
+              "detail": "Documented REST APIs, n8n webhooks, custom User Controls, and GeneXus Server.",
+              "tech": ["REST APIs", "n8n", "GeneXus Server"]
+            }
+          ]
+        },
+        "fullstack": {
+          "label": "Custom (Full-Stack)",
+          "summary": "Web applications, portals, and business systems designed end to end",
+          "layers": [
+            {
+              "index": "01",
+              "title": "Analysis & Data Modeling",
+              "detail": "Requirements mapping, business rules, and relational or document databases.",
+              "tech": ["PostgreSQL", "MySQL", "MongoDB"]
+            },
+            {
+              "index": "02",
+              "title": "Core & Business Logic",
+              "detail": "Typed React and TypeScript interfaces backed by Node.js, Java, or Python services.",
+              "tech": ["React", "TypeScript", "Node.js", "Python"]
+            },
+            {
+              "index": "03",
+              "title": "Integration & Deployment",
+              "detail": "Documented REST APIs, workflow automation, Git version control, and AI tooling.",
+              "tech": ["REST APIs", "Webhooks", "Git / GitHub", "n8n"]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "Services": {
+    "heading": "Systems I build",
+    "intro": "Every engagement starts with domain analysis and a sound data model, from custom platforms for growing businesses to core enterprise systems in production.",
+    "pillars": {
+      "fullstack": {
+        "title": "Custom Full-Stack analysis and development",
+        "description": "Web systems, operational portals, and business applications engineered from discovery and data modeling through production release, focused on clarity and long-term maintainability.",
+        "scope": [
+          "React and TypeScript",
+          "Node.js, Java, and Python",
+          "MySQL, PostgreSQL, and MongoDB",
+          "BackOffice and web portals"
+        ]
+      },
+      "genexus": {
+        "title": "GeneXus\u00A018 analysis, development, and modernization",
+        "description": "Core platform evolution, incident resolution, and legacy desktop reengineering (GeneXus 8/9 Win) into modern GeneXus\u00A018 web architectures while preserving critical business rules.",
+        "scope": [
+          "Win-to-Web migration (GX8 to GX18)",
+          "WorkWithPlus 15 and GAM",
+          "GeneXus Server and Java Generator",
+          "Healthcare and manufacturing ERPs"
+        ]
+      },
+      "integrations": {
+        "title": "Integration architecture and automation",
+        "description": "System interoperability and workflow optimization built on top of dependable foundations: documented REST APIs, webhooks, n8n pipelines, and AI-assisted engineering workflows.",
+        "scope": [
+          "REST APIs and technical docs",
+          "Webhooks and n8n pipelines",
+          "User Controls and chatbots",
+          "Claude Code and MCP"
+        ]
+      }
+    },
+    "closingPrompt": "Planning a custom system from scratch or evolving an existing enterprise platform?",
+    "closingLink": "Start initial project scope"
+  },
+  "Experience": {
+    "heading": "Experience and education",
+    "intro": "Track record combining corporate product teams with autonomous end-to-end deliveries, backed by university training in systems engineering and programming.",
+    "kindLabels": {
+      "corporate": "Corporate team",
+      "autonomous": "Autonomous end-to-end delivery"
+    },
+    "roles": {
+      "confluencia": {
+        "role": "Junior GeneXus Developer",
+        "period": "Mar 2026 - Sep 2026",
+        "summary": "Functional-technical analysis, feature delivery, and maintenance across core healthcare and business platforms (Admifarm, SiSalud Clínica, and ComunicaMe).",
+        "highlights": [
+          "Designed and built documented REST APIs enabling real-time data flow across internal products and external platforms.",
+          "Implemented n8n webhooks and custom User Controls to integrate and deploy the AyudaMe support chatbot.",
+          "Managed issues and technical specifications in Redmine alongside structured API documentation."
+        ]
+      },
+      "datamon": {
+        "role": "Junior GeneXus Developer",
+        "period": "Aug 2025 - Feb 2026",
+        "summary": "Reengineering and web modernization (GeneXus\u00A018) of a legacy textile manufacturing ERP originally built in GeneXus 8.",
+        "highlights": [
+          "Analyzed legacy desktop (Win) code and screen architectures spanning spinning, weaving, and finishing operations.",
+          "Refactored business logic and user flows for web navigation, clarity, and daily operational performance.",
+          "Delivered inside Scrum and Kanban cycles using Jira for requirements tracking and GeneXus Server for deployments."
+        ]
+      },
+      "fs": {
+        "role": "Junior GeneXus Developer",
+        "period": "Feb 2025 - Apr 2025",
+        "summary": "Autonomous discovery, architecture, and deployment of a full gym management platform built for daily use.",
+        "highlights": [
+          "Delivered member management, custom training routines, payments, and attendance tracking in GeneXus\u00A018, WorkWithPlus\u00A015, and MySQL.",
+          "Implemented automated membership expiration rules and role-based authentication using GeneXus Access Manager (GAM)."
+        ]
+      },
+      "f9": {
+        "role": "Junior GeneXus Developer",
+        "period": "Mar 2024 - Dec 2024",
+        "summary": "Full-cycle architecture and independent delivery of a modular platform combining an administrative BackOffice and a web portal.",
+        "highlights": [
+          "Built with GeneXus\u00A018 (Java Generator), WorkWithPlus\u00A015 patterns, GAM authentication, and MySQL for staff, instructors, and members.",
+          "Digitized core workflows including attendance tracking, fee expiration alerts, and billing follow-up."
+        ]
+      }
+    },
+    "credentialsHeading": "University education and certifications",
+    "educationLabel": "National Technological University (UTN)",
+    "educationItems": {
+      "utn-tup": {
+        "degree": "Associate Degree in Programming (TUP)",
+        "period": "Mar 2024 - Dec 2026 (expected graduation)",
+        "detail": "Strong grounding in algorithms, programming logic, systems design, relational databases, and Full-Stack web development."
+      },
+      "utn-ingenieria": {
+        "degree": "Information Systems Engineering",
+        "period": "In progress",
+        "detail": "Formal training in systems analysis, software engineering, data architecture, and structured problem solving."
+      }
+    },
+    "certificationsLabel": "Official GeneXus certifications",
+    "credentialIdPrefix": "Credential",
+    "languagesLabel": "Languages",
+    "languagesValue": "Spanish (Native) and English (Technical and conversational in progress)"
+  },
+  "Projects": {
+    "heading": "Selected case studies",
+    "intro": "Production systems showing how operational bottlenecks translate into structured, maintainable software.",
+    "labels": {
+      "challenge": "Context and challenge",
+      "architecture": "Approach and architecture",
+      "stack": "Applied stack"
+    },
+    "items": {
+      "f9": {
+        "category": "End-to-End Architecture",
+        "title": "Modular BackOffice and member web portal",
+        "challenge": "Daily operations relied on scattered manual tracking for attendance, membership fee expirations, and billing across administrators, instructors, and members.",
+        "architecture": "Independently architected a two-layer modular platform pairing an administrative BackOffice with a role-scoped web portal using GeneXus\u00A018 (Java Generator), WorkWithPlus\u00A015, GAM, and MySQL."
+      },
+      "fs": {
+        "category": "Business Logic & GAM Security",
+        "title": "Comprehensive gym management system",
+        "challenge": "The business needed a unified operational system covering members, routines, payments, and check-ins without recurring billing or expiration mismatches.",
+        "architecture": "Built end-to-end in GeneXus\u00A018, WorkWithPlus\u00A015, and MySQL with automated membership expiration controls and role-based user authentication via GAM."
+      },
+      "datamon": {
+        "category": "Legacy GX8 Win to GX18 Web",
+        "title": "Textile manufacturing ERP modernization",
+        "challenge": "A legacy GeneXus 8 desktop ERP ran core spinning, weaving, and finishing workflows while carrying desktop-era architecture and usability constraints.",
+        "architecture": "Analyzed legacy Win screens and code paths to reengineer business logic for GeneXus\u00A018 web architecture, improving navigation under Scrum/Kanban with Jira and GeneXus Server."
+      },
+      "confluencia": {
+        "category": "Core Systems & Interoperability",
+        "title": "Healthcare ecosystem, REST APIs, and AyudaMe assistant",
+        "challenge": "Core healthcare and business platforms (Admifarm, SiSalud Clínica, and ComunicaMe) required dependable real-time interoperability and embedded user assistance.",
+        "architecture": "Delivered core GeneXus enhancements, designed documented REST APIs across products, and wired n8n webhooks with custom User Controls to deploy the AyudaMe chatbot."
+      }
+    }
+  },
+  "Stack": {
+    "heading": "Technical stack and engineering practice",
+    "intro": "Technologies chosen for the problem at hand, bridging mature enterprise platforms with modern full-stack web engineering.",
+    "groups": {
+      "fullstack": {
+        "title": "Full-Stack development and languages",
+        "note": "Typed web interfaces, backend services, and data processing.",
+        "extraItems": ["Java (Java Generator / Backend)"]
+      },
+      "enterprise": {
+        "title": "Enterprise platforms",
+        "note": "Development, security, and modernization of corporate systems."
+      },
+      "dataArchitecture": {
+        "title": "Databases and architecture",
+        "note": "Relational and document modeling, systems design, and interoperability.",
+        "extraItems": ["Systems Design", "REST APIs"]
+      },
+      "workflowAi": {
+        "title": "Methodologies, AI, and tooling",
+        "note": "Agile delivery, technical documentation, and AI-assisted workflows."
+      }
+    }
+  },
+  "Contact": {
+    "heading": "Let's discuss your project or team",
+    "intro": "Choose the path that fits best: a structured scope wizard for a custom system, or frictionless access to my resume and links for hiring teams.",
+    "tabsLabel": "Inquiry type",
+    "tabs": {
+      "clients": "Custom software & systems",
+      "recruiters": "Recruiters & HR"
+    },
+    "intake": {
+      "stepCounter": "Step {current} of {total}",
+      "progressLabel": "Project scope progress",
+      "steps": {
+        "solution": {
+          "title": "What kind of solution do you need?",
+          "hint": "Select one or more options.",
+          "errorRequired": "Select at least one solution type to continue.",
+          "options": {
+            "management": {
+              "label": "Management system, BackOffice, or web portal",
+              "detail": "Operational workflows, client or member management, roles, billing, and expiration rules."
+            },
+            "genexus": {
+              "label": "GeneXus\u00A018 consulting, evolution, or migration",
+              "detail": "Ongoing development, WorkWithPlus\u00A015, GAM security, or legacy Win-to-Web reengineering."
+            },
+            "integrations": {
+              "label": "Systems integration, REST APIs, or automation",
+              "detail": "Real-time data interoperability, webhooks, n8n workflows, or assistant integrations."
+            },
+            "fullstack": {
+              "label": "Custom Full-Stack web application from scratch",
+              "detail": "End-to-end engineering with React, TypeScript, Node.js, Java, or Python."
+            }
+          }
+        },
+        "scope": {
+          "title": "Starting point and target timeline",
+          "situationLabel": "Current situation",
+          "situationError": "Select your current starting point to continue.",
+          "situations": {
+            "idea": "I have an idea or requirement to define",
+            "manual": "Manual process today (spreadsheets / Excel)",
+            "existing": "Existing system to modernize or integrate"
+          },
+          "horizonLabel": "Target timeline",
+          "horizonError": "Select an estimated timeline so I can frame the response.",
+          "horizons": {
+            "immediate": "Immediate (coming weeks)",
+            "medium": "Medium term (1 to 3 months)",
+            "exploratory": "Exploratory / Initial estimate"
+          }
+        },
+        "context": {
+          "title": "Context and contact details",
+          "contextLabel": "Brief description of the core problem or goal",
+          "contextOptional": "optional",
+          "contextPlaceholder": "Example: We need a web BackOffice to track memberships, role-based access, and monthly billing.",
+          "contextChars": "{count} / {max}",
+          "nameLabel": "Your name",
+          "nameRequired": "required",
+          "namePlaceholder": "Example: Alex Carter",
+          "nameError": "Please enter your name so I know who to reply to.",
+          "companyLabel": "Company or industry",
+          "companyOptional": "optional",
+          "companyPlaceholder": "Example: Healthcare clinic, logistics, retail",
+          "replyChannelLabel": "Preferred reply channel",
+          "replyChannels": {
+            "whatsapp": "WhatsApp",
+            "email": "Email"
+          }
+        },
+        "summary": {
+          "title": "Structured scope brief ready to send",
+          "subtitle": "Review your summary below before opening WhatsApp or your email client. Nothing is sent until you choose a channel.",
+          "labels": {
+            "solutions": "Requested solution",
+            "situation": "Starting point",
+            "horizon": "Target timeline",
+            "context": "Context and goal",
+            "contact": "Contact",
+            "company": "Company / Industry",
+            "replyChannel": "Preferred reply",
+            "emptyContext": "No additional notes (to be discussed on a call)."
+          },
+          "actions": {
+            "whatsapp": "Send via WhatsApp",
+            "email": "Send via Email",
+            "copy": "Copy summary",
+            "copied": "Summary copied",
+            "edit": "Edit answers",
+            "reset": "Start new scope"
+          },
+          "note": "I review every brief personally and reply directly to coordinate an initial analysis call.",
+          "emailSubject": "Custom system scope inquiry - {name}",
+          "plainHeader": "Hi José Ignacio, here is an initial project brief from your portfolio:",
+          "copyStatusAnnouncement": "Summary copied to clipboard."
+        }
+      },
+      "nav": {
+        "back": "Back",
+        "next": "Continue",
+        "review": "Review brief"
+      }
+    },
+    "recruiter": {
+      "availability": "Open to GeneXus\u00A018, Full-Stack, and Systems Analyst roles",
+      "profileHeading": "Quick snapshot for hiring teams",
+      "locationLabel": "Location and availability",
+      "locationValue": "Yerba Buena, Tucumán, Argentina (remote, hybrid, or relocation depending on the role)",
+      "certificationsLabel": "GeneXus certifications",
+      "certificationsValue": "Advanced (2025-38697) and Core (2025-38484)",
+      "educationLabel": "University education",
+      "educationValue": "UTN: Programming Degree (Dec 2026) and Information Systems Engineering (in progress)",
+      "actionsHeading": "One-click access",
+      "downloadPrimaryCv": "Download Resume (English)",
+      "downloadAltCv": "Download Spanish version (PDF)",
+      "copyEmail": "Copy email",
+      "emailCopied": "Email copied",
+      "emailCopiedAnnouncement": "Email address copied to clipboard.",
+      "linkedin": "LinkedIn",
+      "github": "GitHub",
+      "whatsapp": "WhatsApp",
+      "quickContactHeading": "Quick message about an open role",
+      "quickContactHint": "Fill in whatever details you have and open a prefilled Email or WhatsApp message.",
+      "fields": {
+        "nameLabel": "Your name",
+        "namePlaceholder": "Example: Jordan Lee",
+        "companyLabel": "Company or agency",
+        "companyPlaceholder": "Example: Product team or consulting firm",
+        "roleTypeLabel": "Role focus",
+        "roleTypes": {
+          "genexus": "GeneXus\u00A018 Developer / Analyst",
+          "fullstack": "Full-Stack Web Developer",
+          "analyst": "Software Analyst & Developer"
+        },
+        "messageLabel": "Message or job description link",
+        "messagePlaceholder": "Example: Remote product team role, job posting URL..."
+      },
+      "sendEmail": "Open in Email",
+      "sendWhatsapp": "Open in WhatsApp",
+      "emailSubject": "Role opportunity ({roleType}) - {company}",
+      "plainGreeting": "Hi José Ignacio, reaching out regarding a software engineering opportunity:"
+    }
+  },
+  "OpenGraph": {
+    "tagline": ["GeneXus\u00A018", "Full-Stack", "Custom systems"]
+  },
+  "NotFound": {
+    "code": "Error 404",
+    "title": "This page doesn't exist",
+    "description": "The link may have changed or the address has a typo. Head back home to see services, experience, and contact details.",
+    "backHome": "Back to home"
+  },
+  "Footer": {
+    "tagline": "Software analysis, full-stack web development, and enterprise systems.",
+    "locationLabel": "Location",
+    "linksLabel": "Links",
+    "email": "Email",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "cv": "Download CV"
+  }
+}

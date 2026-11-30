@@ -1,0 +1,428 @@
+{
+  "Metadata": {
+    "siteName": "José Ignacio Díaz Romero",
+    "title": "José Ignacio Díaz Romero | Analista y Desarrollador de Software",
+    "description": "Analista y desarrollador de software con experiencia en sistemas empresariales GeneXus 18 y desarrollo web Full-Stack (React, TypeScript, Node.js, Java y Python). Formación en UTN."
+  },
+  "Nav": {
+    "skipToContent": "Saltar al contenido",
+    "ariaLabel": "Navegación principal",
+    "services": "Servicios",
+    "experience": "Experiencia",
+    "projects": "Proyectos",
+    "stack": "Stack",
+    "contact": "Contacto"
+  },
+  "Header": {
+    "homeAriaLabel": "José Ignacio Díaz Romero, ir al inicio",
+    "localeSwitcherLabel": "Idioma",
+    "localeNames": {
+      "es": "Español",
+      "en": "English"
+    },
+    "themeToggleLabel": "Modo oscuro",
+    "menuOpen": "Abrir menú",
+    "menuClose": "Cerrar menú"
+  },
+  "Hero": {
+    "availability": "Disponible para sistemas a medida y roles técnicos",
+    "identityName": "José Ignacio Díaz Romero",
+    "identityRole": "Analista y Desarrollador de Software",
+    "headline": "Desarrollo de software con criterio técnico, análisis y arquitectura.",
+    "lede": "Más de 2 años diseñando, modernizando y llevando a producción sistemas empresariales en GeneXus\u00A018 y aplicaciones Full-Stack (React, TypeScript, Node.js, Java y Python), apoyado en modelado de datos, APIs y formación universitaria en UTN.",
+    "primaryCta": "Cotizar un sistema a medida",
+    "secondaryCta": "Descargar CV",
+    "experienceLink": "Ver trayectoria",
+    "specLabel": "Credenciales verificables",
+    "specs": {
+      "educationLabel": "Formación universitaria",
+      "educationValue": "UTN Tucumán",
+      "educationDetail": "TUP (fin 2026) e Ing. en Sistemas",
+      "certificationsLabel": "Certificaciones GeneXus",
+      "certificationsValue": "Advanced y Core",
+      "certificationsDetail": "2025-38697, 2025-38484",
+      "focusLabel": "Enfoque dual",
+      "focusValue": "GeneXus\u00A018 y Full-Stack",
+      "focusDetail": "Análisis, arquitectura e integraciones"
+    },
+    "blueprint": {
+      "ariaLabel": "Arquitectura de trabajo por enfoque",
+      "tabsLabel": "Seleccionar enfoque arquitectónico",
+      "modes": {
+        "enterprise": {
+          "label": "Enterprise (GeneXus\u00A018)",
+          "summary": "Sistemas corporativos, reingeniería legacy y operación crítica",
+          "layers": [
+            {
+              "index": "01",
+              "title": "Análisis y Modelo de Datos",
+              "detail": "Relevamiento funcional, reingeniería de código Win legacy y modelado relacional.",
+              "tech": ["MySQL", "SQL Server", "PostgreSQL"]
+            },
+            {
+              "index": "02",
+              "title": "Núcleo y Lógica de Negocio",
+              "detail": "Implementación en GeneXus\u00A018 (Generador Java), patrones WorkWithPlus\u00A015 y seguridad GAM.",
+              "tech": ["GeneXus 18", "WorkWithPlus 15", "GAM"]
+            },
+            {
+              "index": "03",
+              "title": "Integración y Despliegue",
+              "detail": "Interoperabilidad con APIs REST, webhooks en n8n, User Controls y GeneXus Server.",
+              "tech": ["APIs REST", "n8n", "GeneXus Server"]
+            }
+          ]
+        },
+        "fullstack": {
+          "label": "A medida (Full-Stack)",
+          "summary": "Aplicaciones web, portales y sistemas de gestión diseñados desde cero",
+          "layers": [
+            {
+              "index": "01",
+              "title": "Análisis y Modelo de Datos",
+              "detail": "Diseño de sistemas, reglas de negocio y bases relacionales o documentales.",
+              "tech": ["PostgreSQL", "MySQL", "MongoDB"]
+            },
+            {
+              "index": "02",
+              "title": "Núcleo y Lógica de Negocio",
+              "detail": "Interfaces web con React y TypeScript respaldadas por servicios en Node.js, Java o Python.",
+              "tech": ["React", "TypeScript", "Node.js", "Python"]
+            },
+            {
+              "index": "03",
+              "title": "Integración y Despliegue",
+              "detail": "APIs REST documentadas, automatización de flujos, control de versiones e IA aplicada.",
+              "tech": ["APIs REST", "Webhooks", "Git / GitHub", "n8n"]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "Services": {
+    "heading": "Qué sistemas construyo",
+    "intro": "Cada proyecto parte del análisis del negocio y un modelo de datos claro, tanto en desarrollos a medida para PyMEs como en plataformas corporativas en producción.",
+    "pillars": {
+      "fullstack": {
+        "title": "Análisis y desarrollo Full-Stack a medida",
+        "description": "Sistemas web, portales operativos y aplicaciones de gestión diseñados desde el relevamiento y modelado de datos hasta la puesta en producción, priorizando claridad de uso y mantenibilidad.",
+        "scope": [
+          "React y TypeScript",
+          "Node.js, Java y Python",
+          "MySQL, PostgreSQL y MongoDB",
+          "BackOffice y portales web"
+        ]
+      },
+      "genexus": {
+        "title": "Análisis, desarrollo y modernización GeneXus\u00A018",
+        "description": "Evolución de sistemas core, resolución de incidencias y reingeniería de aplicaciones legacy de escritorio (GeneXus 8/9 Win) hacia arquitectura web en GeneXus\u00A018 sin perder la lógica crítica del negocio.",
+        "scope": [
+          "Migración Win a Web (GX8 a GX18)",
+          "WorkWithPlus 15 y GAM",
+          "GeneXus Server y Generador Java",
+          "Sistemas core de salud e industria"
+        ]
+      },
+      "integrations": {
+        "title": "Arquitectura de integraciones y automatización",
+        "description": "Interoperabilidad entre sistemas internos y plataformas externas como complemento de soluciones sólidas: APIs REST documentadas, webhooks, flujos en n8n y herramientas de IA aplicadas al ciclo de desarrollo.",
+        "scope": [
+          "APIs REST y documentación técnica",
+          "Webhooks y flujos en n8n",
+          "User Controls y chatbots",
+          "Claude Code y MCP"
+        ]
+      }
+    },
+    "closingPrompt": "¿Tenés un sistema para construir desde cero o una plataforma corporativa para evolucionar?",
+    "closingLink": "Iniciar relevamiento inicial"
+  },
+  "Experience": {
+    "heading": "Trayectoria y formación",
+    "intro": "Experiencia combinada en equipos de producto corporativos y entregas autónomas completas, respaldada por formación universitaria en ingeniería y programación.",
+    "kindLabels": {
+      "corporate": "Equipo corporativo",
+      "autonomous": "Entrega autónoma end-to-end"
+    },
+    "roles": {
+      "confluencia": {
+        "role": "Desarrollador GeneXus Junior",
+        "period": "Mar 2026 - Sep 2026",
+        "summary": "Análisis funcional-técnico, evolución y mantenimiento sobre plataformas core de salud y gestión empresarial (Admifarm, SiSalud Clínica y ComunícaMe).",
+        "highlights": [
+          "Diseño y desarrollo de APIs REST documentadas para interconectar productos internos y garantizar flujo de datos en tiempo real.",
+          "Implementación de webhooks con n8n y configuración de User Controls para desplegar el chatbot de asistencia AyudaMe.",
+          "Seguimiento técnico de incidencias y entregables en Redmine junto con documentación detallada de endpoints."
+        ]
+      },
+      "datamon": {
+        "role": "Desarrollador GeneXus Junior",
+        "period": "Ago 2025 - Feb 2026",
+        "summary": "Reingeniería y modernización hacia entorno web (GeneXus\u00A018) de un ERP legacy para la industria textil construido en GeneXus 8.",
+        "highlights": [
+          "Análisis de código legacy y pantallas de escritorio (Win) abarcando procesos productivos de hilado, tejido y acabado.",
+          "Adaptación de reglas de negocio y rediseño de flujos para mejorar la navegabilidad y operación en entorno web.",
+          "Trabajo colaborativo en ciclos Scrum y Kanban gestionando requerimientos en Jira y despliegues en GeneXus Server."
+        ]
+      },
+      "fs": {
+        "role": "Desarrollador GeneXus Junior",
+        "period": "Feb 2025 - Abr 2025",
+        "summary": "Relevamiento, diseño y construcción autónoma de un sistema integral de gestión para gimnasios puesto en operación.",
+        "highlights": [
+          "Desarrollo end-to-end de administración de socios, rutinas personalizadas, pagos y control diario de asistencias en GeneXus\u00A018, WorkWithPlus\u00A015 y MySQL.",
+          "Implementación de lógica automática de control de vencimientos y autenticación segura por roles mediante GAM."
+        ]
+      },
+      "f9": {
+        "role": "Desarrollador GeneXus Junior",
+        "period": "Mar 2024 - Dic 2024",
+        "summary": "Arquitectura e implementación autónoma de una plataforma modular compuesta por un BackOffice administrativo y un portal web.",
+        "highlights": [
+          "Construcción en GeneXus\u00A018 (Generador Java), patrones WorkWithPlus\u00A015, autenticación GAM y base de datos MySQL para usuarios y profesores.",
+          "Digitalización operativa del control de asistencias, alertas de vencimientos de cuotas y seguimiento de facturación."
+        ]
+      }
+    },
+    "credentialsHeading": "Formación universitaria y certificaciones",
+    "educationLabel": "Universidad Tecnológica Nacional (UTN)",
+    "educationItems": {
+      "utn-tup": {
+        "degree": "Tecnicatura Universitaria en Programación",
+        "period": "Mar 2024 - Dic 2026 (finalización a fin de año)",
+        "detail": "Formación intensiva en algoritmos, lógica de programación, diseño de sistemas, bases de datos relacionales y desarrollo web Full-Stack."
+      },
+      "utn-ingenieria": {
+        "degree": "Ingeniería en Sistemas de Información",
+        "period": "En curso",
+        "detail": "Base formal en análisis de sistemas, ingeniería de software, arquitectura de datos y resolución de problemas complejos."
+      }
+    },
+    "certificationsLabel": "Certificaciones oficiales GeneXus",
+    "credentialIdPrefix": "Credencial",
+    "languagesLabel": "Idiomas",
+    "languagesValue": "Español (Nativo) e Inglés (Técnico y conversacional en formación)"
+  },
+  "Projects": {
+    "heading": "Casos de estudio reales",
+    "intro": "Sistemas llevados a producción que documentan cómo paso del problema operativo a una arquitectura mantenible.",
+    "labels": {
+      "challenge": "Contexto y desafío",
+      "architecture": "Enfoque y arquitectura",
+      "stack": "Stack aplicado"
+    },
+    "items": {
+      "f9": {
+        "category": "Arquitectura End-to-End",
+        "title": "Plataforma modular BackOffice y portal web",
+        "challenge": "La operación dependía de controles manuales dispersos para asistencias, vencimientos de cuotas y seguimiento de facturación entre administración, profesores y alumnos.",
+        "architecture": "Diseño autónomo de una plataforma modular en dos capas: BackOffice administrativo y portal web con permisos diferenciados vía GAM, generador Java en GeneXus\u00A018, WorkWithPlus\u00A015 y modelo relacional en MySQL."
+      },
+      "fs": {
+        "category": "Lógica de negocio y seguridad GAM",
+        "title": "Sistema integral de gestión deportiva",
+        "challenge": "Se necesitaba centralizar el ciclo completo de un gimnasio (alta de socios, rutinas, pagos y accesos) evitando inconsistencias en cuotas vencidas.",
+        "architecture": "Construcción integral en GeneXus\u00A018, WorkWithPlus\u00A015 y MySQL con reglas automatizadas de control de vencimientos y perfiles de acceso gestionados mediante GeneXus Access Manager (GAM)."
+      },
+      "datamon": {
+        "category": "Reingeniería GX8 Win a GX18 Web",
+        "title": "Modernización de ERP textil legacy",
+        "challenge": "Un ERP industrial escrito en GeneXus 8 Win sostenía procesos críticos de hilado, tejido y acabado con restricciones técnicas propias de arquitectura de escritorio.",
+        "architecture": "Análisis profundo de código legacy y pantallas Win para adaptar la lógica de negocio a arquitectura web en GeneXus\u00A018, optimizando navegabilidad bajo entregas ágiles con Jira y GeneXus Server."
+      },
+      "confluencia": {
+        "category": "Sistemas core e interoperabilidad",
+        "title": "Ecosistema de salud, APIs REST y asistente AyudaMe",
+        "challenge": "Productos core de salud y gestión (Admifarm, SiSalud Clínica y ComunícaMe) requerían intercambio confiable de datos en tiempo real y soporte automatizado integrado.",
+        "architecture": "Evolución funcional en GeneXus, diseño y documentación de APIs REST para interoperabilidad, y orquestación de webhooks en n8n conectados a User Controls para desplegar el chatbot AyudaMe."
+      }
+    }
+  },
+  "Stack": {
+    "heading": "Stack técnico y criterios de trabajo",
+    "intro": "Herramientas elegidas según el problema, combinando ecosistemas corporativos maduros con desarrollo web moderno y flujo de ingeniería ordenado.",
+    "groups": {
+      "fullstack": {
+        "title": "Desarrollo Full-Stack y lenguajes",
+        "note": "Frontend tipado, servicios backend y procesamiento de datos.",
+        "extraItems": ["Java (Generador Java / Backend)"]
+      },
+      "enterprise": {
+        "title": "Plataformas Enterprise",
+        "note": "Construcción, seguridad y migración de sistemas corporativos."
+      },
+      "dataArchitecture": {
+        "title": "Bases de datos y arquitectura",
+        "note": "Modelado relacional y documental, diseño de sistemas e interoperabilidad.",
+        "extraItems": ["Diseño de Sistemas", "APIs REST"]
+      },
+      "workflowAi": {
+        "title": "Metodologías, IA y herramientas",
+        "note": "Entrega ágil, documentación técnica y desarrollo asistido por IA."
+      }
+    }
+  },
+  "Contact": {
+    "heading": "Conversemos sobre tu proyecto o equipo",
+    "intro": "Elegí el camino según lo que necesites: relevamiento estructurado para un sistema a medida o acceso directo a mi perfil para oportunidades laborales.",
+    "tabsLabel": "Tipo de consulta",
+    "tabs": {
+      "clients": "Cotizar un sistema a medida",
+      "recruiters": "Oportunidades laborales"
+    },
+    "intake": {
+      "stepCounter": "Paso {current} de {total}",
+      "progressLabel": "Progreso del relevamiento",
+      "steps": {
+        "solution": {
+          "title": "¿Qué tipo de solución necesitás?",
+          "hint": "Podés elegir una o más opciones.",
+          "errorRequired": "Seleccioná al menos un tipo de solución para continuar.",
+          "options": {
+            "management": {
+              "label": "Sistema de gestión, BackOffice o portal web",
+              "detail": "Control operativo, clientes o socios, roles, vencimientos y facturación."
+            },
+            "genexus": {
+              "label": "Consultoría, evolución o migración GeneXus\u00A018",
+              "detail": "Mantenimiento evolutivo, WorkWithPlus\u00A015, GAM o reingeniería Win a Web."
+            },
+            "integrations": {
+              "label": "Integración de sistemas, APIs REST o automatización",
+              "detail": "Interconexión entre plataformas, webhooks, flujos con n8n o chatbots."
+            },
+            "fullstack": {
+              "label": "Aplicación web Full-Stack desde cero",
+              "detail": "Desarrollo a medida con React, TypeScript, Node.js, Java o Python."
+            }
+          }
+        },
+        "scope": {
+          "title": "Punto de partida y horizonte estimado",
+          "situationLabel": "Situación actual",
+          "situationError": "Indicá cuál es tu punto de partida actual.",
+          "situations": {
+            "idea": "Tengo una idea o necesidad a definir",
+            "manual": "Operamos de forma manual (planillas o Excel)",
+            "existing": "Tenemos un sistema existente para modernizar o integrar"
+          },
+          "horizonLabel": "Horizonte o urgencia estimada",
+          "horizonError": "Elegí un horizonte estimado para orientar la propuesta.",
+          "horizons": {
+            "immediate": "Inmediato (próximas semanas)",
+            "medium": "Mediano plazo (1 a 3 meses)",
+            "exploratory": "Exploratorio / Presupuesto inicial"
+          }
+        },
+        "context": {
+          "title": "Contexto y datos de contacto",
+          "contextLabel": "Breve descripción del objetivo o problema principal",
+          "contextOptional": "opcional",
+          "contextPlaceholder": "Ej.: Necesitamos ordenar el control de cuotas, asistencias y facturación en un panel web con permisos por rol.",
+          "contextChars": "{count} / {max}",
+          "nameLabel": "Tu nombre",
+          "nameRequired": "requerido",
+          "namePlaceholder": "Ej.: Martín Gómez",
+          "nameError": "Ingresá tu nombre para poder dirigirte la respuesta.",
+          "companyLabel": "Empresa o rubro",
+          "companyOptional": "opcional",
+          "companyPlaceholder": "Ej.: Estudio contable, clínica, distribuidora",
+          "replyChannelLabel": "Canal preferido de respuesta",
+          "replyChannels": {
+            "whatsapp": "WhatsApp",
+            "email": "Email"
+          }
+        },
+        "summary": {
+          "title": "Ficha de relevamiento lista para enviar",
+          "subtitle": "Revisá el resumen antes de abrir WhatsApp o tu correo. No se envía nada hasta que elijas un canal.",
+          "labels": {
+            "solutions": "Solución buscada",
+            "situation": "Punto de partida",
+            "horizon": "Horizonte estimado",
+            "context": "Contexto y objetivo",
+            "contact": "Contacto",
+            "company": "Empresa / Rubro",
+            "replyChannel": "Respuesta preferida",
+            "emptyContext": "Sin detalles adicionales (a conversar en reunión)."
+          },
+          "actions": {
+            "whatsapp": "Enviar por WhatsApp",
+            "email": "Enviar por Email",
+            "copy": "Copiar resumen",
+            "copied": "Resumen copiado",
+            "edit": "Editar respuestas",
+            "reset": "Nuevo relevamiento"
+          },
+          "note": "Recibo personalmente cada relevamiento y respondo para coordinar una reunión breve de análisis sin compromiso.",
+          "emailSubject": "Relevamiento de sistema a medida - {name}",
+          "plainHeader": "Hola José Ignacio, te comparto un relevamiento inicial desde tu portfolio:",
+          "copyStatusAnnouncement": "Resumen copiado al portapapeles."
+        }
+      },
+      "nav": {
+        "back": "Volver",
+        "next": "Continuar",
+        "review": "Ver resumen"
+      }
+    },
+    "recruiter": {
+      "availability": "Disponible para roles GeneXus\u00A018, Full-Stack y Análisis de Sistemas",
+      "profileHeading": "Perfil rápido para RRHH y equipos técnicos",
+      "locationLabel": "Ubicación y modalidad",
+      "locationValue": "Yerba Buena, Tucumán, Argentina (remoto, híbrido o relocalización según oportunidad)",
+      "certificationsLabel": "Certificaciones GeneXus",
+      "certificationsValue": "Advanced (2025-38697) y Core (2025-38484)",
+      "educationLabel": "Formación universitaria",
+      "educationValue": "UTN: TUP (fin 2026) e Ingeniería en Sistemas de Información (en curso)",
+      "actionsHeading": "Acceso directo en 1 clic",
+      "downloadPrimaryCv": "Descargar CV (Español)",
+      "downloadAltCv": "Descargar versión en inglés (PDF)",
+      "copyEmail": "Copiar email",
+      "emailCopied": "Email copiado",
+      "emailCopiedAnnouncement": "Dirección de email copiada al portapapeles.",
+      "linkedin": "LinkedIn",
+      "github": "GitHub",
+      "whatsapp": "WhatsApp",
+      "quickContactHeading": "Contacto rápido sobre una vacante",
+      "quickContactHint": "Completá lo que tengas a mano y abrí el mensaje prearmado por Email o WhatsApp.",
+      "fields": {
+        "nameLabel": "Tu nombre",
+        "namePlaceholder": "Ej.: Laura Fernández",
+        "companyLabel": "Empresa o consultora",
+        "companyPlaceholder": "Ej.: Confluencia IT",
+        "roleTypeLabel": "Tipo de posición",
+        "roleTypes": {
+          "genexus": "Desarrollador / Analista GeneXus\u00A018",
+          "fullstack": "Desarrollador Web Full-Stack",
+          "analyst": "Analista y Desarrollador de Software"
+        },
+        "messageLabel": "Mensaje o link a la búsqueda",
+        "messagePlaceholder": "Ej.: Buscamos perfil híbrido para equipo de producto, link a la vacante..."
+      },
+      "sendEmail": "Abrir en Email",
+      "sendWhatsapp": "Abrir en WhatsApp",
+      "emailSubject": "Oportunidad laboral ({roleType}) - {company}",
+      "plainGreeting": "Hola José Ignacio, te contacto por una oportunidad laboral:"
+    }
+  },
+  "OpenGraph": {
+    "tagline": ["GeneXus\u00A018", "Full-Stack", "Sistemas a medida"]
+  },
+  "NotFound": {
+    "code": "Error 404",
+    "title": "Esta página no existe",
+    "description": "El enlace pudo haber cambiado o la dirección tiene un error. Volvé al inicio para ver servicios, trayectoria y contacto.",
+    "backHome": "Volver al inicio"
+  },
+  "Footer": {
+    "tagline": "Análisis y desarrollo de software full-stack y sistemas corporativos.",
+    "locationLabel": "Ubicación",
+    "linksLabel": "Enlaces",
+    "email": "Email",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "cv": "Descargar CV"
+  }
+}

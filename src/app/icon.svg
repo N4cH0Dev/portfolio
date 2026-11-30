@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <title>JI</title>
+  <style>
+    .bg { fill: #003d8b; }
+    .mark { stroke: #f4f7fb; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #5e95df; }
+      .mark { stroke: #090c11; }
+    }
+  </style>
+  <rect class="bg" width="32" height="32" rx="7" />
+  <g class="mark" fill="none" stroke-width="3.2" stroke-linecap="butt" stroke-linejoin="round">
+    <path d="M13.5 8v10.5a4.5 4.5 0 0 1-4.5 4.5" />
+    <path d="M21 8v15" />
+  </g>
+</svg>
