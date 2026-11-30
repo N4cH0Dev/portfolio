@@ -12,6 +12,10 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Local AI agent skill folders (not part of the shipped app):
+    ".*/**",
+    "skills/**",
+    "data/**",
   ]),
 ]);
 

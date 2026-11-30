@@ -4,9 +4,9 @@ Bilingual (ES/EN) software engineering portfolio focused on enterprise systems (
 
 ## Stack
 
-- **Framework:** Next.js 16 (App Router, `src/proxy.ts`, static prerendering)
+- **Framework:** Next.js 16 (App Router, `src/proxy.ts`, Cache Components & static prerendering)
 - **Language:** TypeScript (strict mode + compile-time ES/EN message parity check)
-- **Styling & Motion:** Tailwind CSS v4, OKLCH Light/Dark design tokens (`next-themes`), `motion`
+- **Styling & Motion:** Tailwind CSS v4, OKLCH Light/Dark design tokens (React 19 native `ThemeProvider`), `motion`
 - **i18n:** `next-intl` with automatic `Accept-Language` detection (`/es` for Spanish, `/en` default fallback)
 - **SEO & Metadata:** Dynamic localized Open Graph images (`next/og`), custom SVG favicon, `robots.ts`, `sitemap.ts`
 
@@ -24,3 +24,12 @@ Bilingual (ES/EN) software engineering portfolio focused on enterprise systems (
 ```bash
 npm install
 npm run dev
+```
+
+## Verification & Production Build
+
+```bash
+npm run lint
+npm run build
+npm run start
+```
